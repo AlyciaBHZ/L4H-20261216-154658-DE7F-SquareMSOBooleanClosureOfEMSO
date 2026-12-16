@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "层数零的一阶句子可以空存在块嵌入。",
+      "clause": "mso",
+      "conclusion": "任意层数的句子都需有相应低层布尔表示。",
+      "definitions": "交替集合前缀与一阶主体构成二阶闭句范式。",
+      "dependencies": "标准前束化可用单元素集合模拟一阶变量。",
+      "hypotheses": "允许空首块，从而也能容纳全称开始的前缀。",
+      "nonvacuity": "至少有量化一个格点并检查自身相等的句子。",
+      "quantifiers": "自然数层级与合法前缀句子都在全称量化范围。",
+      "scope_and_credit": "保留通信中的可能性为待答问题，未宣称已有结论。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "边长一仍必须满足双向的语义等价。",
+      "clause": "squares",
+      "conclusion": "须对每种合法的有色正方形都给出相等真值。",
+      "definitions": "图样类型的高和宽是同一个有限指标大小。",
+      "dependencies": "相同格点解释保证两个求值器使用相同邻接。",
+      "hypotheses": "只测试正边长且字母表非空的情形。",
+      "nonvacuity": "对所有正尺寸都有常色图样，域不会为空。",
+      "quantifiers": "在选定布尔组合后才全称选择边长和着色。",
+      "scope_and_credit": "没有从方形推广到无长宽限制的矩形。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "单独一个存在句也属于有效的布尔组合。",
+      "clause": "boolean",
+      "conclusion": "借助德摩根律可以表达有限析取等布尔操作。",
+      "definitions": "递归构造器只有原子、取反和二元合取。",
+      "dependencies": "递归求值严格依照语法构造器进行。",
+      "hypotheses": "组合保持字母数，不能引入新的自由谓词。",
+      "nonvacuity": "两个原子取反再合取仍生成有限语法树。",
+      "quantifiers": "每个原句只选择一次有限布尔组合。",
+      "scope_and_credit": "布尔闭包允许取补，未要求存在层本身封闭。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "没有集合变量的主体可取零宽前缀作原子。",
+      "clause": "atoms",
+      "conclusion": "组合的叶节点只调用存在层的真实语义。",
+      "definitions": "原子前缀固定一块并从存在量化开始。",
+      "dependencies": "叶子求值调用格点解释与空的外层赋值。",
+      "hypotheses": "允许多个集合变量但禁止原子间共享自由变量。",
+      "nonvacuity": "恒真和恒假一阶句子均能作合法原子。",
+      "quantifiers": "每个原子都必须是同字母表上的存在层闭句。",
+      "scope_and_credit": "原文中存在二阶句子的限制保留在原子类型上。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "若只能为每个边长分别找到组合则不满足目标。",
+      "clause": "equivalent",
+      "conclusion": "等价要求同时排除错误接受和错误拒绝。",
+      "definitions": "组合求值同原句语义比较使用双向等价。",
+      "dependencies": "语义递归不依赖选择额外模型或非标准解释。",
+      "hypotheses": "左右共用相同字母数且没有外加编码。",
+      "nonvacuity": "原句若已是存在层可直接取对应原子。",
+      "quantifiers": "同一布尔式须在所有尺寸和所有图样上一致成立。",
+      "scope_and_credit": "低层分离不会自动决定任意布尔组合是否足够。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "45acbde8b285edce91770d035ed54cfe73ae3162da21b43bcc1be3f706eb2eb6",
+  "repository": "lean4human/L4H-20261216-154658-DE7F-SquareMSOBooleanClosureOfEMSO",
+  "reviewer_operation": "site-review-yC5tg5npUBi7bYeIulcXxhNdWVppeKRrHw61OmjSEys",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "任取正字母数及任意有限集合前缀的闭句，选择同字母表的有限布尔表达式。原子限定为存在块闭句，否定和合取生成全部布尔组合。组合须在每个正边长和每种着色上一致等价。",
+  "source_digest": "bde647aff4b7feca2e54091106b53e42777448502bc0c821586776d4eaa3b1e8",
+  "target_id": "proposition"
+}
