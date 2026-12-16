@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "ed95158939d3e66aca061ee45582a10730079e8048f26458056ce8cdd81e71eb",
-      "source": {
-        "revision": "3e40bc09203969506be3d7b89a0d9c3dcb5094a7",
-        "path": "README.md",
-        "sha256": "bde647aff4b7feca2e54091106b53e42777448502bc0c821586776d4eaa3b1e8",
-        "authors": [
-          "Oliver Matz"
-        ],
-        "locator": "Open Problem Garden, node 37448, Discussion, Matz on Boolean combinations",
-        "prior_credit": "Grandjean's question in the Garden reports this possibility in a personal communication from Oliver Matz."
-      },
       "reading": {
         "en": {
           "statement": "Is every monadic second-order sentence on square pictures equivalent to a Boolean combination of existential monadic second-order sentences?",
@@ -35,7 +23,43 @@
           "title": "方形图样上存在单元二阶句子的布尔组合",
           "value": "第一存在层取布尔闭包后，能否表达方形图样上全部单元二阶性质？"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The prefix may be empty. A zero-length first block permits universal-first prefixes. The witness may vary with the sentence but never with the side or labelling.",
+        "correspondence": {
+          "conclusion": "One fixed Boolean combination agrees with the given sentence on all nonempty squares.",
+          "correspondence": "To obtain a monadic prefix, encode any first-order variable as a singleton set, require uniqueness within the first-order tests, and express each atom using the unique representatives. Move set quantifiers outward after renaming. The remaining local tests and their Boolean combinations are first-order. This gives some finite level for every MSO sentence, with no claim of preserving an original alternation count.",
+          "definitions": "A cell is a pair of finite indices. Two directed unit steps give the signature, together with letter predicates and equality. The first-order matrix uses negation, conjunction and existential cell binding. These give disjunction and universal binding by duality. Each outer block binds a finite tuple of unary predicates. Its Boolean index records the quantifier and flips after each block. Empty blocks allow padding. No free variables remain. The second inductive type is a finite tree of level-one sentences with negation and conjunction. Disjunction follows by De Morgan's law.",
+          "hypotheses": "Use a finite nonempty alphabet, positive square sizes, equality and two directed successor relations. The Boolean combination is finite, over the original alphabet, and must work at every size.",
+          "reviewer": "site-review-yC5tg5npUBi7bYeIulcXxhNdWVppeKRrHw61OmjSEys",
+          "scope": "This is the possibility attributed to Matz, treated as a question. The printed spelling of existential is retained in the quote. The question concerns finite squares, without order predicates or infinite tilings.",
+          "source_statement": "Is every monadic second-order sentence on square pictures equivalent to a Boolean combination of existential monadic second-order sentences?"
+        },
+        "dependencies": "Mathlib finite indices, indexed inductive syntax and structural recursion. Predicate assignments range over all subsets.",
+        "domains": "Use a finite nonempty alphabet, positive square sizes, equality and two directed successor relations. The Boolean combination is finite, over the original alphabet, and must work at every size.",
+        "evidence": {
+          "audit_sha256": "a1f0fa919e7089e134cc86a01b57f57d1375cdd8d4c76acd9644d2f06e0aec44",
+          "owner_pull_request": 1,
+          "proposal_sha256": "45acbde8b285edce91770d035ed54cfe73ae3162da21b43bcc1be3f706eb2eb6"
+        },
+        "nonvacuity": "One-letter squares exist at every positive size. A Boolean expression can consist of just one atom or of an atom conjoined with its negation.",
+        "preparer": "site-publication-3e40bc09203969506be3d7b89a0d9c3dcb5094a7",
+        "reviewer": "site-review-yC5tg5npUBi7bYeIulcXxhNdWVppeKRrHw61OmjSEys",
+        "source_sha256": "bde647aff4b7feca2e54091106b53e42777448502bc0c821586776d4eaa3b1e8",
+        "target_digest": "ed95158939d3e66aca061ee45582a10730079e8048f26458056ce8cdd81e71eb"
+      },
+      "source": {
+        "authors": [
+          "Oliver Matz"
+        ],
+        "locator": "Open Problem Garden, node 37448, Discussion, Matz on Boolean combinations",
+        "path": "README.md",
+        "prior_credit": "Grandjean's question in the Garden reports this possibility in a personal communication from Oliver Matz.",
+        "revision": "3e40bc09203969506be3d7b89a0d9c3dcb5094a7",
+        "sha256": "bde647aff4b7feca2e54091106b53e42777448502bc0c821586776d4eaa3b1e8"
+      },
+      "state": "ready",
+      "target_digest": "ed95158939d3e66aca061ee45582a10730079e8048f26458056ce8cdd81e71eb"
     }
   }
 }
