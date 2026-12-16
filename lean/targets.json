@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-154658-DE7F-SquareMSOBooleanClosureOfEMSO",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "ed95158939d3e66aca061ee45582a10730079e8048f26458056ce8cdd81e71eb",
+      "source": {
+        "revision": "3e40bc09203969506be3d7b89a0d9c3dcb5094a7",
+        "path": "README.md",
+        "sha256": "bde647aff4b7feca2e54091106b53e42777448502bc0c821586776d4eaa3b1e8",
+        "authors": [
+          "Oliver Matz"
+        ],
+        "locator": "Open Problem Garden, node 37448, Discussion, Matz on Boolean combinations",
+        "prior_credit": "Grandjean's question in the Garden reports this possibility in a personal communication from Oliver Matz."
+      },
+      "reading": {
+        "en": {
+          "statement": "Is every monadic second-order sentence on square pictures equivalent to a Boolean combination of existential monadic second-order sentences?",
+          "title": "Boolean combinations of existential MSO on squares",
+          "value": "Does Boolean closure of the first existential level already give all of MSO on squares?"
+        },
+        "zh": {
+          "statement": "方形图样上的每个单元二阶句子，是否都等价于若干存在单元二阶句子的布尔组合？",
+          "title": "方形图样上存在单元二阶句子的布尔组合",
+          "value": "第一存在层取布尔闭包后，能否表达方形图样上全部单元二阶性质？"
+        }
+      }
+    }
+  }
 }
